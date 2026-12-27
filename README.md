@@ -46,7 +46,7 @@ MobileNetV3 on ECG images.
 </p>
 
 <p align="center">
-  Kaggle Notebooks Expert (top 4%) · AWS Solutions Architect Associate · 400+ on LeetCode
+  Kaggle Notebooks Expert (top 4%) · AWS Solutions Architect Associate · Pupil @Codeforces · 500+ on LeetCode 
 </p>
 
 <p align="center">
