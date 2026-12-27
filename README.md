@@ -2,7 +2,8 @@
 
 <br><br>
 
-AI engineer working on agents, memory and the backends that hold them up. Currently an AI Consultant at **Accely (Eerly AI)**.
+AI engineer working on agents, memory and the backends that hold them up.
+Currently an AI Intern at **Accely (Eerly AI)**.
 
 <br>
 
